@@ -1,0 +1,6 @@
+body { margin:0; font-family:Arial; background:#111; color:white; }
+.navbar { display:flex; justify-content:space-between; padding:15px; background:#1a1a1a; }
+.navbar a { color:white; margin:0 10px; text-decoration:none; }
+.hero { text-align:center; padding:80px 20px; background:#222; }
+.features { display:flex; justify-content:center; gap:20px; padding:40px; }
+.feature { background:#1b1b1b; padding:20px; border-radius:10px; width:200px; text-align:center; }
